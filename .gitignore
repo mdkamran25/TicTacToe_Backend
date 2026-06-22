@@ -1,0 +1,17 @@
+.env
+/nodemodules
+/dist
+/build
+/coverage
+/tsconfig.tsbuildinfo
+.DS_Store
+.idea
+.vscode
+*.log
+*.tsbuildinfo
+*.env
+*.local
+*.cache
+*.tmp
+*.bak
+*.swp       
